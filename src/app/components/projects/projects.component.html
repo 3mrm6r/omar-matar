@@ -10,8 +10,8 @@
         Featured &amp; <span class="gradient-text">Projects</span>
       </h2>
       <p class="section-subtitle">
-        A showcase of full-stack web applications and software built with clean architecture,
-        Angular, and ASP.NET Core.
+        A showcase of web and desktop software built with Angular, ASP.NET Core, Python,
+        and C++.
       </p>
     </div>
 
@@ -52,6 +52,15 @@
         (click)="setCategory('frontend')"
       >
         <span>Frontend &amp; Canvas</span>
+      </button>
+
+      <button
+        type="button"
+        class="filter-pill"
+        [class.active]="activeCategory() === 'desktop'"
+        (click)="setCategory('desktop')"
+      >
+        <span>Desktop</span>
       </button>
 
       <!-- <button

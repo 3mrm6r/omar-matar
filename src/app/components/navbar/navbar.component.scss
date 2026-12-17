@@ -82,7 +82,7 @@
 .desktop-nav {
   display: none;
 
-  @media (min-width: 900px) {
+  @media (min-width: 1200px) {
     display: block;
   }
 }
@@ -258,7 +258,7 @@
   align-items: center;
   justify-content: center;
 
-  @media (min-width: 900px) {
+  @media (min-width: 1200px) {
     display: none;
   }
 }

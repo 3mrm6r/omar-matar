@@ -235,6 +235,7 @@
 
 .cert-issuer-row {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 0.4rem;
   font-size: 0.8rem;

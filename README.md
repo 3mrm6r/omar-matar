@@ -33,8 +33,9 @@ Angular 22 · TypeScript · Signals · Standalone Components · Reactive Forms �
   - Skill levels (Advanced, Proficient, Comfortable, Learning).
 - 🚀 **Projects**
   - Project cards with an architecture details modal and GitHub links.
-- 🎓 **Education**
+- 🎓 **Education & Certifications**
   - B.Sc. in Computer Science, University of Jordan, with relevant coursework.
+  - Industry certifications (Oracle, Google Cloud, HackerRank, Cisco) with links to verify each one.
 - 📬 **Contact**
   - Reactive form with field validation.
   - Copy email to clipboard with tooltip feedback.
@@ -74,7 +75,8 @@ All portfolio content lives in one file:
 3. **Skills:** edit `skillsCategories`.
 4. **Experience:** edit `experiences`.
 5. **Education:** edit `educations`.
-6. **Hero code snippets:** edit `terminalCodeSnippets`.
+6. **Certifications:** edit `certifications`.
+7. **Hero code snippets:** edit `terminalCodeSnippets`.
 
 ---
 
@@ -93,7 +95,7 @@ omar-portfolio/
 │   │   │   ├── experience/          # Experience and journey
 │   │   │   ├── projects/            # Project cards
 │   │   │   ├── project-modal/       # Architecture details modal
-│   │   │   ├── education/           # Degree and coursework
+│   │   │   ├── education/           # Degree, coursework and certifications
 │   │   │   ├── contact/             # Contact form and channels
 │   │   │   └── footer/              # Footer and back-to-top button
 │   │   ├── core/

@@ -4,7 +4,7 @@ export interface Project {
   tagline: string;
   description: string;
   longDescription: string;
-  category: 'all' | 'fullstack' | 'frontend' | 'backend' | 'cloud' | 'ai';
+  category: 'all' | 'fullstack' | 'frontend' | 'backend' | 'cloud' | 'ai' | 'desktop';
   tags: string[];
   metrics: string[];
   image: string;
